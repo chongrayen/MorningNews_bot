@@ -1,0 +1,11 @@
+node_modules/
+.env
+.github_pat
+.openclaw/
+AGENTS.md
+SOUL.md
+USER.md
+TOOLS.md
+IDENTITY.md
+HEARTBEAT.md
+BOOTSTRAP.md
